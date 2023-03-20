@@ -1,0 +1,109 @@
+# Leertaak: Interactive Functionality🔩
+
+## Inhoudsopgave
+* [Opdracht criteria ✅](#Opdrachtcriteria)
+* [Analyseren 🔍](#Analyseren)
+* [Ontwerpen ✏️](#Ontwerpen)
+* [Bouwen 🔨](#Bouwen)
+* [Integreren ♾](#Integreren)
+* [Testen 🩺](#Testen)
+
+# 
+
+### Opdracht criteria ✅
+
+_De **focus** van deze sprint: Progressive Enhancement, toegankelijkheid en testresultaten gebruiken voor het verbeteren van een ontwerp		<br>_
+_Het **doel** van deze opdracht: leren hoe je een, voor iedereen toegankelijke, interactieve functionaliteit kan ontwerpen en maken met behulp van Progressive Enhancement._
+
+**_Voor deze leertaak gelden de gedragscriteria:_**
+<br>
+<br>
+_M: Je houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever_<br>
+_S: Je draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording_<br>
+_C: Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden_<br>
+_P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting_<br>
+_P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen_
+
+**_Deze opdracht is ✔ als:_**
+
+_...Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML_<br>
+_...Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)_<br>
+_...Je website is online gepubliceerd_<br>
+_...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki_<br>
+_...Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki_<br>
+_...Je hebt comments in je Node-code waarmee de server-side code is uitgelegd_<br>
+_...Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast_<br>
+
+# 
+
+### Analyseren 🔍
+
+Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
+
+➜ User story: https://github.com/fdnd-agency (eentje uit sprint 9 kiezen)<br>
+➜REST-API: Bekijk in de documentatie van de API of er voor de user story_ een POST endpoint is en hoe die werkt. (bron: https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee )
+tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
+
+* _	_ 
+* _	_ 
+* _	_ 
+* _	_ 
+
+
+* ✔ ~~	 ~~ ➜ 
+* ✔ ~~	~~ ➜ 
+* ✔ ~~	 ~~ ➜
+* ✖ 	➜ 
+
+#
+
+### Ontwerpen ✏️
+
+Bedenken + schetsen wat ik wil maken. In 3 lagen opbouwen: progressive enhancement.
+
+1. Core functionality: serverside posten van data (HTML, formulieren, NodeJS, volgorde/hiërarchie)
+2. Wireflow: core functionaliteiten van user story in wireflow tekenen. (inclusief alle verschillende states van formulier, versturen van data, succes state + evt. errors) 
+3. Breakdown: HTML formulier-elementen + pseudo-code voor wat er in NodeJS gebeurt. 
+
+#
+
+### Bouwen 🔨
+
+Inrichten ontwikkelomgeving: server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON
+- Installeer de Node ontwikkelomgeving
+- installeer de packages
+- Maak de files en folders aan (npm init + npm install express ejs dotenv of kopieer project sprint 8 + npm install)
+
+Progressive enhancement: coding stategy om te zorgen dat je website het “altijd” doet. 
+1. Laag 1 content layer: Core functionality bouwen (HTML, formulieren, NodeJS)
+2. Laag 2: presentation layer: CSS (feedback voor de gebruiker + huisstijl)
+3. Laag 3 client-side scripting: Client-side JavaScript (verbetering User Experience )
+
+
+#
+
+### Integreren ♾
+
+* pagina publiceren (cyclic.sh)
+* Git commits
+
+#
+
+### Testen 🩺
+
+Geen controle over welke verschillende devices + browsers mensen gebruiken dus testen = belangrijk.
+
+- testen in verschillende browsers/devices. ([caniuse.com](https://caniuse.com/), [html5test.com](https://html5test.com/), [css3test.com](http://css3test.com/) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) )
+* code/design reviews 
+
+
+<br>
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+
