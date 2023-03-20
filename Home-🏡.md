@@ -44,14 +44,15 @@ Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
 ➜REST-API: Bekijk in de documentatie van de API of er voor de user story_ een POST endpoint is en hoe die werkt. (bron: https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee )
 tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
 
-* _	_ 
-* _	_ 
-* _	_ 
-* _	_ 
+* _✔20-03-'23: instructies leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen, planning van sprint 9 bekeken_
+* _✔20-03-'23: meer verschillende mappen/routes, ik verwacht dat ik hier even met extra aandacht naar zal moeten kijken en evt. hulp bij vragen_ 
+* _✔leervraag sprint 8: ik wil verder met leren begrijpen hoe JS client/serverside werken (zo min mogelijk copy/paste) + focus op routes maken/mappen/stappen van opzetten serveromgeving en koppelen server/clientside _ 
 
 
-* ✔ ~~	 ~~ ➜ 
-* ✔ ~~	~~ ➜ 
+<br>
+<br>
+<br>
+
 * ✔ ~~	 ~~ ➜
 * ✖ 	➜ 
 
@@ -64,6 +65,9 @@ Bedenken + schetsen wat ik wil maken. In 3 lagen opbouwen: progressive enhanceme
 1. Core functionality: serverside posten van data (HTML, formulieren, NodeJS, volgorde/hiërarchie)
 2. Wireflow: core functionaliteiten van user story in wireflow tekenen. (inclusief alle verschillende states van formulier, versturen van data, succes state + evt. errors) 
 3. Breakdown: HTML formulier-elementen + pseudo-code voor wat er in NodeJS gebeurt. 
+
+* ✔ ~~	 ~~ ➜
+* ✖ 	➜ 
 
 #
 
@@ -79,6 +83,8 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 2. Laag 2: presentation layer: CSS (feedback voor de gebruiker + huisstijl)
 3. Laag 3 client-side scripting: Client-side JavaScript (verbetering User Experience )
 
+* ✔ ~~	 ~~ ➜
+* ✖ 	➜ 
 
 #
 
@@ -86,6 +92,9 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 
 * pagina publiceren (cyclic.sh)
 * Git commits
+
+* ✔ ~~	 ~~ ➜
+* ✖ 	➜ 
 
 #
 
@@ -95,6 +104,9 @@ Geen controle over welke verschillende devices + browsers mensen gebruiken dus t
 
 - testen in verschillende browsers/devices. ([caniuse.com](https://caniuse.com/), [html5test.com](https://html5test.com/), [css3test.com](http://css3test.com/) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) )
 * code/design reviews 
+
+* ✔ ~~	 ~~ ➜
+* ✖ 	➜ 
 
 
 <br>
