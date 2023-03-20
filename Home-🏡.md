@@ -44,9 +44,19 @@ Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
 ➜REST-API: Bekijk in de documentatie van de API of er voor de user story_ een POST endpoint is en hoe die werkt. (bron: https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee )
 tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
 
-* _✔20-03-'23: instructies leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen, planning van sprint 9 bekeken_
-* _✔20-03-'23: meer verschillende mappen/routes, ik verwacht dat ik hier even met extra aandacht naar zal moeten kijken en evt. hulp bij vragen_ 
-* _✔leervraag sprint 8: ik wil verder met leren begrijpen hoe JS client/serverside werken (zo min mogelijk copy/paste) + focus op routes maken/mappen/stappen van opzetten serveromgeving en koppelen server/clientside _ 
+20-03-'23:<br>
+✔Instructies leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen, planning van sprint 9 bekeken<br>
+✔Dit viel op: meer verschillende mappen/routes. Ik verwacht dat ik hier even met extra aandacht naar zal moeten kijken en evt. hulp bij vragen<br>
+✔Leertaak geforked/gecloned + wiki opgezet<br> 
+✔Leervraag sprint 8: ik wil verder met leren begrijpen hoe JS client/serverside werken (zo min mogelijk copy/paste) + focus op routes maken/mappen/stappen van opzetten serveromgeving en koppelen server/clientside<br> 
+✔Insomnia.rest account aangemaakt<br> 
+✔Bronnen bekeken analysefase:<br>
+➜ progressive enhancement: the basic layout = not a broken layout<br>
+➜ less effort, less code<br>
+➜ REST = Representational State Transfer. API = Application Program Interface<br>
+➜ REST API voor webservices (API voor apps/platforms)
+➜ REST API = "datakabel" die communicatie tussen systemen mogelijk maakt/koppelt
+✔User story gekozen ➜ Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier
 
 
 <br>
