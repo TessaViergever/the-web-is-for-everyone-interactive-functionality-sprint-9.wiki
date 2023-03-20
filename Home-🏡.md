@@ -40,23 +40,29 @@ _...Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement i
 
 Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
 
-➜ User story: https://github.com/fdnd-agency (eentje uit sprint 9 kiezen)<br>
-➜REST-API: Bekijk in de documentatie van de API of er voor de user story_ een POST endpoint is en hoe die werkt. (bron: https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee )
-tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
+* ✔ ~~User story: https://github.com/fdnd-agency (eentje uit sprint 9 kiezen)~~ 
+* REST-API: Bekijk in de documentatie van de API of er voor de user story een POST endpoint is en hoe die werkt. (tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.)
 
 20-03-'23:<br>
 ✔Instructies leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen, planning van sprint 9 bekeken<br>
 ✔Dit viel op: meer verschillende mappen/routes. Ik verwacht dat ik hier even met extra aandacht naar zal moeten kijken en evt. hulp bij vragen<br>
 ✔Leertaak geforked/gecloned + wiki opgezet<br> 
+✔User story gekozen ➜ Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier<br>
 ✔Leervraag sprint 8: ik wil verder met leren begrijpen hoe JS client/serverside werken (zo min mogelijk copy/paste) + focus op routes maken/mappen/stappen van opzetten serveromgeving en koppelen server/clientside<br> 
-✔Insomnia.rest account aangemaakt<br> 
+✔Insomnia.rest account aangemaakt + programma gedownload en geinstalleerd<br> 
 ✔Bronnen bekeken analysefase:<br>
-➜ progressive enhancement: the basic layout = not a broken layout<br>
-➜ less effort, less code<br>
-➜ REST = Representational State Transfer. API = Application Program Interface<br>
-➜ REST API voor webservices (API voor apps/platforms)
-➜ REST API = "datakabel" die communicatie tussen systemen mogelijk maakt/koppelt
-✔User story gekozen ➜ Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier
+➜ Progressive enhancement: the basic layout = not a broken layout. + less effort, less code<br>
+➜ REST = Representational State Transfer. API = Application Program Interface.<br>
+➜ REST API = "datakabel" die communicatie tussen systemen mogelijk maakt/koppelt<br>
+➜ REST API = voor webservices (API = voor apps/platforms)<br>
+➜ Binnen REST API zijn 4 levels:
+1. Level 0 - The swamp of POX: single HTTP-methode (POST) voor aanmaken resources. Communicatie o.b.v. XML.
+2. Level 1 - Resources:(collective van) resources is kerndata waarmee applicatie werkt. Je bouwt zelf de link tussen resources/collecties om de juiste data op te halen.
+3. Level 2 - HTTP Verbs: HTTP-actie die je kunt uitvoeren op een collectie/resource (GET: Haal resource op, POST: Maakresource aan, PUT: Update resource, DELETE: Verwijder resource, OPTIONS: Haal mogelijke Methods voor resource op, HEAD: Haal header-gegevens op).
+4. Level 3 - Hypermedia Controls: het maken van een link (o.b.v. HTTP) tussen resources. 
+
+
+
 
 
 <br>
