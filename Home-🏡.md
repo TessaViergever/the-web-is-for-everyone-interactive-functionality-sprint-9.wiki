@@ -12,10 +12,10 @@
 
 ### Opdracht criteria ✅
 
-_De **focus** van deze sprint: Progressive Enhancement, toegankelijkheid en testresultaten gebruiken voor het verbeteren van een ontwerp		<br>_
-_Het **doel** van deze opdracht: leren hoe je een, voor iedereen toegankelijke, interactieve functionaliteit kan ontwerpen en maken met behulp van Progressive Enhancement._
+De **focus** van deze sprint: Progressive Enhancement, toegankelijkheid en testresultaten gebruiken voor het verbeteren van een ontwerp<br>
+Het **doel** van deze opdracht: leren hoe je een, voor iedereen toegankelijke, interactieve functionaliteit kan ontwerpen en maken met behulp van Progressive Enhancement.
 
-**_Voor deze leertaak gelden de gedragscriteria:_**
+**Voor deze leertaak gelden de gedragscriteria:**
 <br>
 <br>
 _M: Je houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever_<br>
@@ -24,12 +24,12 @@ _C: Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aa
 _P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting_<br>
 _P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen_
 
-**_Deze opdracht is ✔ als:_**
+**Deze opdracht is ✔ als:**
 
-_...Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML_<br>
+_...Je hebt een interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML_<br>
 _...Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)_<br>
 _...Je website is online gepubliceerd_<br>
-_...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki_<br>
+_...Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de wiki_<br>
 _...Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki_<br>
 _...Je hebt comments in je Node-code waarmee de server-side code is uitgelegd_<br>
 _...Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast_<br>
