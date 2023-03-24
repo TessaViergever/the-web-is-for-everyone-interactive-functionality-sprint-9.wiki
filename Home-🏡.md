@@ -74,7 +74,7 @@ Bedenken + schetsen wat ik wil maken. In 3 lagen opbouwen: progressive enhanceme
 Stap 1. Core functionaliteiten (week 1):<br>
 ✔ Site map gemaakt om een idee te krijgen hoe de structuur eruit gaat zien (core functionality).
 <br>
-<img width="400" alt="sitemap" src="https://user-images.githubusercontent.com/112861180/227524750-3568252d-a3b0-4aa0-9ffb-1d3cf4139b39.jpeg">
+<img width="300" alt="sitemap" src="https://user-images.githubusercontent.com/112861180/227524750-3568252d-a3b0-4aa0-9ffb-1d3cf4139b39.jpeg">
 <br>
 ✔ Een schets gemaakt van hoe het formulier er ongeveer uit moet komen te zien met wat hints/dingen op op te letten(core functionality).
 <br>
@@ -101,7 +101,7 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 ### Integreren ♾
 
 * ✔~~pagina publiceren (cyclic.sh)~~
-* Git commits
+* ✔~~Git commits~~
 
 24-03-32:
 <br>
@@ -120,13 +120,16 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 
 ### Testen 🩺
 
-Geen controle over welke verschillende devices + browsers mensen gebruiken dus testen = belangrijk.
+Geen controle over welke verschillende devices + browsers mensen gebruiken. Testen = belangrijk!
 
 - testen in verschillende browsers/devices. ([caniuse.com](https://caniuse.com/), [html5test.com](https://html5test.com/), [css3test.com](http://css3test.com/) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) )
 * code/design reviews 
 
+24-03-23:<br>
+✔ Code & design review gedaan. Mijn werk van afgelopen week heb ik laten zien aan een groepje medestudenten. Ik heb een aantal issues ingeschoten bij klasgenoten. Op mijn werk heb ik (nog) geen issues ontvangen.<br>
+<img width="400" alt="Tessa presenteert haar werk op een groot scherm" src="https://user-images.githubusercontent.com/112861180/227528456-e29070dd-efbf-4211-b78c-b6fcea8d0275.png">
+
 * ✔ ~~	 ~~ ➜
-* ✖ 	➜ 
 
 
 <br>
