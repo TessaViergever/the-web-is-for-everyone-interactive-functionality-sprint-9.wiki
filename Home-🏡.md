@@ -98,13 +98,17 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 22-03-23:<br>
 ✔ Mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald<br>
 ✔ De voorbeeldcode gekopieerd, geplakt en mee gepuzzeld (aan/uitzetten etc)<br>
-✔
-
+✔ HTML en CSS langsgelopen en waar nodig aangepast<br>
+✔ nieuwe pagina's en bijbehorende routes aangemaakt
 
 23-03-23:<br>
+✔ Het voorbeeld formulier aangepast<br>
 ✔ GET method gebruikt om een overzicht van alle stekjes (uit de API) in te laden<br>
 ✔ POST method gebruikt om, middels een formulier, een nieuw stekje toe te kunnen voegen<br>
-✔ 
+
+24-03-23:<br>
+✔ code & design review: mijn werk gepresenteerd en issues ingeschoten bij klasgenoten<br>
+✔ in wiki gedocumenteerd
 
 #
 
