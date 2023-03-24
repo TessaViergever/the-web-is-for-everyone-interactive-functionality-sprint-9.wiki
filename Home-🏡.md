@@ -44,13 +44,14 @@ Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
 * ✔~~REST-API: Bekijk in de documentatie van de API of er voor de user story een POST endpoint is en hoe die werkt. (tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.)~~
 
 20-03-'23:<br>
-✔Instructies leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen, planning van sprint 9 bekeken<br>
-✔Dit viel op: meer verschillende mappen/routes. Ik verwacht dat ik hier even met extra aandacht naar zal moeten kijken en evt. hulp bij vragen<br>
-✔Leertaak geforked/gecloned + wiki opgezet<br> 
-✔User story gekozen ➜ Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier<br>
-✔Leervraag S8: meer leren over JS client vs serverside: opzetten nodeomgeving/routes/mappenstructuur/koppelling server-browser (zo min mogelijk copy/paste)<br> 
-✔Insomnia.rest account aangemaakt + programma gedownload en geinstalleerd<br> 
-✔Bronnen bekeken analysefase:<br>
+Vandaag heb ik de instructies van de leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen en de planning van sprint 9 bekeken.<br>
+Het viel me op dat er meer verschillende mappen/routes zijn dan in sprint 8. Ik verwacht dat ik hier met wat extra aandacht naar zal moeten kijken en hulp vragen waar nodig. Dit sluit mooi aan op mijn leervraag vanuit sprint 8: meer leren over JS client versus serverside (opzetten node omgeving, routes, mappenstructuur, koppeling server-browser ➜ zo min mogelijk copy/paste gebruiken).
+<br>
+<br>
+De leertaak heb ik geforked en gecloned en vervolgens heb ik de wiki opgezet. Ook heb ik een user story gekozen (➜ Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier).
+<br>
+<br>
+Hierna heb ik de bronnen van de analysefase bekeken. Dit heeft me de volgende kennis opgeleverd:<br>
 ➜ Progressive enhancement: the basic layout = not a broken layout. + less effort, less code<br>
 ➜ REST = Representational State Transfer. API = Application Program Interface.<br>
 ➜ REST API = "datakabel" die communicatie tussen systemen mogelijk maakt/koppelt<br>
@@ -60,6 +61,8 @@ Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
 2. Level 1 - Resources:(collective van) resources is kerndata waarmee applicatie werkt. Je bouwt zelf de link tussen resources/collecties om de juiste data op te halen.
 3. Level 2 - HTTP Verbs: HTTP-actie die je kunt uitvoeren op een collectie/resource (GET: Haal resource op, POST: Maakresource aan, PUT: Update resource, DELETE: Verwijder resource, OPTIONS: Haal mogelijke Methods voor resource op, HEAD: Haal header-gegevens op).
 4. Level 3 - Hypermedia Controls: het maken van een link (o.b.v. HTTP) tussen resources. 
+
+Tot slot heb ik het programma Insomnia geïnstalleerd. Dit is een handige tool om API endpoint onderzoek te kunnen doen.
 
 #
 
@@ -71,14 +74,15 @@ Bedenken + schetsen wat ik wil maken. In 3 lagen opbouwen: progressive enhanceme
 * Stap 2. Wireflow: core functionaliteiten van user story in wireflow tekenen. (inclusief alle verschillende states van formulier, versturen van data, succes state + evt. errors) 
 * Stap 3. Breakdown: HTML formulier-elementen + pseudo-code voor wat er in NodeJS gebeurt. 
 
-Stap 1. Core functionaliteiten (week 1):<br>
-✔ Site map gemaakt om een idee te krijgen hoe de structuur eruit gaat zien (core functionality).
+Stap 1. Core functionaliteiten (week 1):
+<br>
+Deze week heb ik een site map gemaakt om een idee te krijgen hoe de structuur eruit gaat zien (core functionality).
 <br>
 <img width="300" alt="sitemap" src="https://user-images.githubusercontent.com/112861180/227524750-3568252d-a3b0-4aa0-9ffb-1d3cf4139b39.jpeg">
 <br>
-✔ Een schets gemaakt van hoe het formulier er ongeveer uit moet komen te zien met wat hints/dingen op op te letten(core functionality).
+Daarnaast heb ik een schets gemaakt van hoe het formulier er ongeveer uit moet komen te zien. Op deze schets heb ik een aantal hints en dingen op op te letten geschreven (core functionality).
 <br>
-<img width="600" alt="ontwerpschets formulier plant toevoegen" src="https://user-images.githubusercontent.com/112861180/227525456-beb716d6-40cb-4838-9e6c-8e5dd0115a31.jpeg">
+<img width="400" alt="ontwerpschets formulier plant toevoegen" src="https://user-images.githubusercontent.com/112861180/227525456-beb716d6-40cb-4838-9e6c-8e5dd0115a31.jpeg">
 
 #
 
@@ -96,19 +100,10 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 3. Laag 3 client-side scripting: Client-side JavaScript (verbetering User Experience )
 
 22-03-23:<br>
-✔ Mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald<br>
-✔ De voorbeeldcode gekopieerd, geplakt en mee gepuzzeld (aan/uitzetten etc)<br>
-✔ HTML en CSS langsgelopen en waar nodig aangepast<br>
-✔ nieuwe pagina's en bijbehorende routes aangemaakt
+Vandaag heb ik mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald. Ik heb de de voorbeeldcode gekopieerd, geplakt en ben hier mee gaan puzzelen (dingen aan/uit zetten en kijken wat het doet). De HTML en CSS ben ik langsgelopen en hier en daar wat dingen aangepast/toegevoegd. Ook heb ik vandaag nieuwe pagina's (.ejs) en de bijbehorende routes (.js) aangemaakt.
 
 23-03-23:<br>
-✔ Het voorbeeld formulier aangepast<br>
-✔ GET method gebruikt om een overzicht van alle stekjes (uit de API) in te laden<br>
-✔ POST method gebruikt om, middels een formulier, een nieuw stekje toe te kunnen voegen<br>
-
-24-03-23:<br>
-✔ code & design review: mijn werk gepresenteerd en issues ingeschoten bij klasgenoten<br>
-✔ in wiki gedocumenteerd
+Het doel van vandaag was om de POST method te gebruiken om, middels een formulier, een nieuw stekje toe te kunnen voegen. Dit is gelukt. De stappen hiervoor bestonden uit het aanpassen van het voorbeeld formulier en de GET method gebruiken om een overzicht van alle stekjes (uit de API) in te laden.
 
 #
 
@@ -119,16 +114,19 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 
 24-03-32:
 <br>
-✔ De pagina staat nu live op cyclic. Op een gratis account is maar ruimte voor 3 live projecten. Ik heb daarom sprint 8 offline gehaald, het werk uit die sprint komt in deze sprint terug.<br>
-✔ Twee (cyclic) foutmeldingen opgelost. 
+De pagina staat nu live op cyclic. Op een gratis account is maar ruimte voor 3 live projecten. Ik heb daarom sprint 8 offline gehaald, het werk uit die sprint komt in deze sprint terug. Ook heb ik twee (cyclic) foutmeldingen opgelost. De eerste ging over de instellingen van node/nodemon (afbeelding 1). Vervolgens moest ik de API link nog even toevoegen op cyclic zodat de data uit de API opgehaald kon worden (afbeelding 2).
 <br>
-➜ De eerste ging over de instellingen van node/nodemon.
+<br>
+Afbeelding 1.
 <br>
 <img width="600" alt="foutmelding van cyclic omdat node/nodemon niet goed ingesteld stonden" src="https://user-images.githubusercontent.com/112861180/227522458-a4b48f58-d80c-46a4-a049-418554070730.png">
 <br>
-➜ Vervolgens moest ik de API link nog even toevoegen op cyclic zodat de data uit de API opgehaald kon worden.
+<br>
+Afbeelding 2.
 <br>
 <img width="400" alt="error melding omdat de api link ontbrak in cyclic" src="https://user-images.githubusercontent.com/112861180/227522833-056bbe92-7c24-45bd-8606-e26d326dd67e.png">
+
+
 
 #
 
@@ -140,10 +138,9 @@ Geen controle over welke verschillende devices + browsers mensen gebruiken. Test
 * code/design reviews 
 
 24-03-23:<br>
-✔ Code & design review gedaan. Mijn werk van afgelopen week heb ik laten zien aan een groepje medestudenten. Ik heb een aantal issues ingeschoten bij klasgenoten. Op mijn werk heb ik (nog) geen issues ontvangen.<br>
+We hebben vandaag een code & design review gedaan. Ik heb mijn werk gepresenteerd en issues ingeschoten bij klasgenoten. Zelf heb ik (nog) geen issues ontvangen. Ook ben ik bezig geweest met documenteren en het uitwerken van mijn wiki. 
+<br>
 <img width="400" alt="Tessa presenteert haar werk op een groot scherm" src="https://user-images.githubusercontent.com/112861180/227528456-e29070dd-efbf-4211-b78c-b6fcea8d0275.png">
-
-* ✔ ~~	 ~~ ➜
 
 
 <br>
