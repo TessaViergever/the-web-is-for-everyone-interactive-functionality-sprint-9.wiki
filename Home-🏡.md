@@ -95,6 +95,16 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 2. Laag 2: presentation layer: CSS (feedback voor de gebruiker + huisstijl)
 3. Laag 3 client-side scripting: Client-side JavaScript (verbetering User Experience )
 
+22-03-23:<br>
+✔ Mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald<br>
+✔ De voorbeeldcode gekopieerd, geplakt en mee gepuzzeld (aan/uitzetten etc)<br>
+✔
+
+
+23-03-23:<br>
+✔ GET method gebruikt om een overzicht van alle stekjes (uit de API) in te laden<br>
+✔ POST method gebruikt om, middels een formulier, een nieuw stekje toe te kunnen voegen<br>
+✔ 
 
 #
 
