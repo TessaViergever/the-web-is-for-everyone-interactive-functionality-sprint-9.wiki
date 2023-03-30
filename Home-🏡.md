@@ -26,8 +26,8 @@ _P: Je schetst om gedachten en processen te verkennen en abstracte begrippen ove
 
 **Deze opdracht is ✅ als:**
 
-_...Je hebt een interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML_<br>
-_...Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)_<br>
+_✅Je hebt een interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML_<br>
+_✅Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)_<br>
 _✅Je website is online gepubliceerd_<br>
 _✅Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de wiki_<br>
 _...Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki_<br>
