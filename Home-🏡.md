@@ -1,12 +1,12 @@
 # Leertaak: Interactive Functionality🔩
 
 ## Inhoudsopgave
-* [Opdracht criteria ✅](#Opdrachtcriteria)
-* [Analyseren 🔍](#Analyseren)
-* [Ontwerpen ✏️](#Ontwerpen)
-* [Bouwen 🔨](#Bouwen)
-* [Integreren ♾](#Integreren)
-* [Testen 🩺](#Testen)
+* [Opdracht criteria ✅](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#opdracht-criteria-)
+* [Analyseren 🔍](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#analyseren-)
+* [Ontwerpen ✏️](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#ontwerpen-%EF%B8%8F)
+* [Bouwen 🔨](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#bouwen-)
+* [Integreren ♾](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#integreren-)
+* [Testen 🩺](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#testen-)
 
 # 
 
@@ -71,7 +71,7 @@ Tot slot heb ik het programma Insomnia geïnstalleerd. Dit is een handige tool o
 Bedenken + schetsen wat ik wil maken. In 3 lagen opbouwen: progressive enhancement.
 
 * ✔ ~~Stap 1. Core functionality: serverside posten van data (HTML, formulieren, NodeJS, volgorde/hiërarchie)~~
-* Stap 2. Wireflow: core functionaliteiten van user story in wireflow tekenen. (inclusief alle verschillende states van formulier, versturen van data, succes state + evt. errors) 
+* ✔ ~~Stap 2. Wireflow: core functionaliteiten van user story in wireflow tekenen. (inclusief alle verschillende states van formulier, versturen van data, succes state + evt. errors)~~
 * Stap 3. Breakdown: HTML formulier-elementen + pseudo-code voor wat er in NodeJS gebeurt. 
 
 Stap 1. Core functionaliteiten (week 1):
