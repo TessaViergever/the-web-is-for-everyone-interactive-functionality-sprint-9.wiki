@@ -30,9 +30,9 @@ _✅Je hebt een interactieve functionaliteit ontworpen en gemaakt met Node, Expr
 _✅Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)_<br>
 _✅Je website is online gepubliceerd_<br>
 _✅Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de wiki_<br>
-_...Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki_<br>
+_✅Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki_<br>
 _✅Je hebt comments in je Node-code waarmee de server-side code is uitgelegd_<br>
-_...Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast_<br>
+_✅Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast_<br>
 
 # 
 
@@ -134,13 +134,42 @@ Afbeelding 2.
 
 Geen controle over welke verschillende devices + browsers mensen gebruiken. Testen = belangrijk!
 
-- testen in verschillende browsers/devices. ([caniuse.com](https://caniuse.com/), [html5test.com](https://html5test.com/), [css3test.com](http://css3test.com/) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) )
-* code/design reviews 
+* ~~testen in verschillende browsers/devices.~~
+* ~~code/design reviews~~
 
 24-03-23:<br>
 We hebben vandaag een code & design review gedaan. Ik heb mijn werk gepresenteerd en issues ingeschoten bij klasgenoten. Zelf heb ik (nog) geen issues ontvangen. Ook ben ik bezig geweest met documenteren en het uitwerken van mijn wiki. 
 <br>
 <img width="400" alt="Tessa presenteert haar werk op een groot scherm" src="https://user-images.githubusercontent.com/112861180/227528456-e29070dd-efbf-4211-b78c-b6fcea8d0275.png">
+
+31-03-23:<br>
+Vandaag stond in het teken van testen op verschillende (oude) devices/browsers. Met mijn Plant Swap groepje hebben we onze pagina's getest. Per squad heeft uit elk project iemand zijn of haar bevindingen gepresenteerd. Voor Plant Swap heb ik de presentatie gedaan.
+
+Op welk apparaat, welke browser + browserversie ik mijn pagina heb getest:
+1. iPhone 5 | Safari: pagina kon niet geladen worden/internet problemen
+2. MacBook Air 2013 | Safari: 14 / Chrome: 102
+3. IPhone 5S | Safari 12
+4. Huawei P40 Light | Huawei Browser 99
+5. IPod Touch | Safari 6.0.1
+
+Dit waren mijn bevindingen:
+1. Geen – internet deed het niet.
+2. Ziet er prima uit, zowel in safari als Chrome. (vergelijkbaar met mijn HP laptop op Google Chrome 111)
+3.* Emoji’s worden blokjes (plantje in H1 op index pagina)
+   * 2 de 2e en 3e afbeeldingen in de carrousel op index pagina laden niet. 
+   * Op de planten overzichtspagina zijn de planten afbeeldingen super smal/langgerekt
+4. * Emoji -> blokje met kruisje erin (H1 index & in buttons in formulieren)
+    * Emoji in tekst in footer doet het wel
+    * ziet er verder netjes uit en lijkt prima te werken 
+5. * de CSS lijkt niet (helemaal) te werken. Can I Use gebruikt: custom properties worden niet ondersteund in Safari 6. Als fallback bijv. overal weer de kleuren los bijzetten defeats the purpose van custom properties. Optie: een aantal belangrijke <elementen> in kleur van huisstijl bijv. Als je vooraf weet dat de doelgroep op oudere devices zitten, dan toch de moeite nemen om fallback overal op te zetten. Zelf de afweging maken.  
+     * core functionaliteiten lijken te werken, het ziet er alleen niet uit (menu in footer werkt)
+     * emoji’s laden niet in buttons
+      * menu in header kun je wel aanklikken + opent, laat vervolgens geen menu items zien (CSS?)
+<br>
+<img width="300" alt="oude iPod waarop mijn plantswap pagina te zien is" src="https://user-images.githubusercontent.com/112861180/229519240-9095acb0-7860-4ded-ba87-408d37fd7bf5.jpeg">
+
+<img width="300" alt="iPod Touch waarop mijn plantswap pagina te zien is maar zonder stijling" src="https://user-images.githubusercontent.com/112861180/229519560-30bbee9c-0a62-4944-a600-d06ce6e949ab.jpeg">
+
 
 
 <br>
