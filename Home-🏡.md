@@ -7,7 +7,7 @@
 * [Bouwen 🔨](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#bouwen-)
 * [Integreren ♾](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#integreren-)
 * [Testen 🩺](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#testen-)
-* [Control Flow 🌊]()
+* [Control Flow 🌊](https://github.com/TessaViergever/the-web-is-for-everyone-interactive-functionality-sprint-9/wiki/Home-%F0%9F%8F%A1#deeltaak-control-flow-)
 
 # 
 
