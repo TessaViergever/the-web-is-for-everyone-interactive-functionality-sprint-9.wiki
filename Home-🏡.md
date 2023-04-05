@@ -103,7 +103,7 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 Vandaag heb ik mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald. Ik heb de de voorbeeldcode gekopieerd, geplakt en ben hier mee gaan puzzelen (dingen aan/uit zetten en kijken wat het doet). De HTML en CSS ben ik langsgelopen en hier en daar wat dingen aangepast/toegevoegd. Ook heb ik vandaag nieuwe pagina's (.ejs) en de bijbehorende routes (.js) aangemaakt.
 
 23-03-23:<br>
-Het doel van vandaag was om de POST method te gebruiken om, middels een formulier, een nieuw stekje toe te kunnen voegen. Dit is gelukt. De stappen hiervoor bestonden uit het aanpassen van het voorbeeld formulier en de GET method gebruiken om een overzicht van alle stekjes (uit de API) in te laden.
+Het doel van vandaag was om de POST method te gebruiken om, middels een formulier, een nieuw stekje toe te kunnen voegen. Dit is gelukt. Mijn eerst stap was het aanpassen van het voorbeeld formulier. Uiteindelijk heb ik ervoor gekozen om deze code weg te gooien en heb ik het formulier zelf gemaakt. Daarna heb ik de GET method gebruikt om een overzicht van alle stekjes (uit de API) in te laden. De POST method maakt het vervolgens mogelijk voor een gebruiker om het formulier in te vullen en op te sturen. Deze data wordt geplaatst op de plantenlijst pagina = een nieuw stekje toegevoegd.
 
 #
 
