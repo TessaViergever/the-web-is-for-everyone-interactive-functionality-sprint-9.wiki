@@ -106,6 +106,9 @@ Vandaag heb ik mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald. Ik h
 23-03-23:<br>
 Het doel van vandaag was om de POST method te gebruiken om, middels een formulier, een nieuw stekje toe te kunnen voegen. Dit is gelukt. Mijn eerst stap was het aanpassen van het voorbeeld formulier. Daarna heb ik de GET method gebruikt om een overzicht van alle stekjes (uit de API) in te laden. De POST method maakt het vervolgens mogelijk voor een gebruiker om het formulier in te vullen en op te sturen. Deze data wordt geplaatst op de plantenlijst pagina = een nieuw stekje toegevoegd.
 
+Het concept GET/POST binnen API-server-browser vond ik eerst erg onduidelijk. Om dit te verduidelijken voor mezelf heb ik een schets gemaakt.
+<img width="400" alt="mijn schets die de post en get methode binnen API, server en browser duidelijk maakt" src="https://user-images.githubusercontent.com/112861180/230357742-4d317e8f-2f42-4622-8320-b7eba3594f27.jpeg">
+
 #
 
 ### Integreren ♾
