@@ -85,6 +85,12 @@ Daarnaast heb ik een schets gemaakt van hoe het formulier er ongeveer uit moet k
 <br>
 <img width="400" alt="ontwerpschets formulier plant toevoegen" src="https://user-images.githubusercontent.com/112861180/227525456-beb716d6-40cb-4838-9e6c-8e5dd0115a31.jpeg">
 
+Stap 2. De core functionaliteiten van user story in wireflow tekenen
+<img width="400" alt="deel 1 wireflow core functionaliteiten" src="https://user-images.githubusercontent.com/112861180/230373517-2fed0319-3a15-4fed-b366-37b5d6c45212.jpeg">
+<br>
+<br>
+<img width="400" alt="deel 2 wireflow core functionaliteiten" src="https://user-images.githubusercontent.com/112861180/230373578-788007c2-d202-4b80-a2ec-db81468fe642.jpeg">
+
 #
 
 ### Bouwen 🔨
