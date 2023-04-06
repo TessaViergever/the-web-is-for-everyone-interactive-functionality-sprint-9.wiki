@@ -165,7 +165,7 @@ Dit waren mijn bevindingen:
 4. * Emoji -> blokje met kruisje erin (H1 index & in buttons in formulieren)
     * Emoji in tekst in footer doet het wel
     * ziet er verder netjes uit en lijkt prima te werken 
-5. * de CSS lijkt niet (helemaal) te werken. Can I Use gebruikt: custom properties worden niet ondersteund in Safari 6. Als fallback bijv. overal weer de kleuren los bijzetten defeats the purpose van custom properties. Optie: een aantal belangrijke <elementen> in kleur van huisstijl bijv. Als je vooraf weet dat de doelgroep op oudere devices zitten, dan toch de moeite nemen om fallback overal op te zetten. Zelf de afweging maken.  
+5. * de CSS lijkt niet (helemaal) te werken. Can I Use gebruikt: custom properties worden niet ondersteund in Safari 6. Als fallback bijv. overal weer de kleuren los bijzetten defeats the purpose van custom properties. Tip die ik kreeg tijdens het presenteren van mijn bevindingen: een aantal belangrijke <elementen> in kleur van huisstijl bijv. Als je vooraf weet dat de doelgroep op oudere devices zitten, dan toch de moeite nemen om fallback overal op te zetten. Zelf de afweging maken.  
      * core functionaliteiten lijken te werken, het ziet er alleen niet uit (menu in footer werkt)
      * emoji’s laden niet in buttons
       * menu in header kun je wel aanklikken + opent, laat vervolgens geen menu items zien (CSS?)
