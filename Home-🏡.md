@@ -177,6 +177,13 @@ Dit waren mijn bevindingen:
      * emoji’s laden niet in buttons
       * menu in header kun je wel aanklikken + opent, laat vervolgens geen menu items zien (CSS?)
 <br>
+<br>
+Can I use laat zien dat custom properties niet ondersteund worden in safari versie 6
+<br>
+<img width="500" alt="can i use laat zien dat custom properties niet ondersteund worden in safari versie 6" src="https://user-images.githubusercontent.com/112861180/230711971-1a7118ea-d2d7-41ef-9095-c0ebeb9618de.png">
+<br>
+<br>
+De oude Ipod touch waarop mijn plantswap pagina te zien is. Omdat custom properties in Safari 6 niet ondersteund worden zie je geen CSS styling.
 <img width="300" alt="oude iPod waarop mijn plantswap pagina te zien is" src="https://user-images.githubusercontent.com/112861180/229519240-9095acb0-7860-4ded-ba87-408d37fd7bf5.jpeg">
 
 <img width="300" alt="iPod Touch waarop mijn plantswap pagina te zien is maar zonder stijling" src="https://user-images.githubusercontent.com/112861180/229519560-30bbee9c-0a62-4944-a600-d06ce6e949ab.jpeg">
