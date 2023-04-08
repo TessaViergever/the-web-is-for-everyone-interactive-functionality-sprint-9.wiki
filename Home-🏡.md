@@ -44,24 +44,23 @@ Kies een user story + onderzoek hoe posten van data werkt met de REST-API.
 * ✔ ~~User story: https://github.com/fdnd-agency (eentje uit sprint 9 kiezen)~~ 
 * ✔~~REST-API: Bekijk in de documentatie van de API of er voor de user story een POST endpoint is en hoe die werkt. (tip: [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.)~~
 
-20-03-'23:<br>
-Vandaag heb ik de instructies van de leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen en de planning van sprint 9 bekeken.<br>
-Het viel me op dat er meer verschillende mappen/routes zijn dan in sprint 8. Ik verwacht dat ik hier met wat extra aandacht naar zal moeten kijken en hulp vragen waar nodig. Dit sluit mooi aan op mijn leervraag vanuit sprint 8: meer leren over JS client versus serverside (opzetten node omgeving, routes, mappenstructuur, koppeling server-browser ➜ zo min mogelijk copy/paste gebruiken).
+**Workshop over toegankelijke webformulieren + analysefase | 20-03-'23**
+<br><br>
+Vandaag heb ik de workshop over toegankelijke webformulieren gevolgd. Daarnaast heb ik de instructies van de leertaak doorgelezen, bekeken wat ik per fase van DLC moet doen en de planning van sprint 9 bekeken. Het viel me op dat er meer verschillende mappen/routes zijn dan in sprint 8. Ik verwacht dat ik hier met wat extra aandacht naar zal moeten kijken en hulp vragen waar nodig. Dit sluit mooi aan op mijn leervraag vanuit sprint 8: meer leren over JS client versus serverside (opzetten node omgeving, routes, mappenstructuur, koppeling server-browser en hierbij zo min mogelijk copy/paste gebruiken).
 <br>
 <br>
 De leertaak heb ik geforked en gecloned en vervolgens heb ik de wiki opgezet. Ook heb ik een user story gekozen (➜ Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier).
-<br>
-<br>
-Hierna heb ik de bronnen van de analysefase bekeken. Dit heeft me de volgende kennis opgeleverd:<br>
-➜ Progressive enhancement: the basic layout = not a broken layout. + less effort, less code<br>
-➜ REST = Representational State Transfer. API = Application Program Interface.<br>
-➜ REST API = "datakabel" die communicatie tussen systemen mogelijk maakt/koppelt<br>
-➜ REST API = voor webservices (API = voor apps/platforms)<br>
-➜ Binnen REST API zijn 4 levels:
-1. Level 0 - The swamp of POX: single HTTP-methode (POST) voor aanmaken resources. Communicatie o.b.v. XML.
-2. Level 1 - Resources:(collective van) resources is kerndata waarmee applicatie werkt. Je bouwt zelf de link tussen resources/collecties om de juiste data op te halen.
-3. Level 2 - HTTP Verbs: HTTP-actie die je kunt uitvoeren op een collectie/resource (GET: Haal resource op, POST: Maakresource aan, PUT: Update resource, DELETE: Verwijder resource, OPTIONS: Haal mogelijke Methods voor resource op, HEAD: Haal header-gegevens op).
-4. Level 3 - Hypermedia Controls: het maken van een link (o.b.v. HTTP) tussen resources. 
+<br><br>
+Hierna heb ik de bronnen van de analysefase bekeken. Dit heeft me de volgende kennis opgeleverd:
+* Progressive enhancement: the basic layout = not a broken layout. + less effort, less code<br>
+* REST = Representational State Transfer. API = Application Program Interface.<br>
+* REST API = "datakabel" die communicatie tussen systemen mogelijk maakt/koppelt<br>
+*  REST API = voor webservices (API = voor apps/platforms)<br>
+* Binnen REST API zijn 4 levels:<br>
+➜ Level 0 | The swamp of POX: single HTTP-methode (POST) voor aanmaken resources. Communicatie o.b.v. XML.<br>
+➜ Level 1 | Resources: (collective van) resources is kerndata waarmee applicatie werkt. Zelf link bouwen tussen resources/collecties om de juiste data op te halen.<br>
+➜ Level 2 | HTTP Verbs: HTTP-actie die je kunt uitvoeren op een collectie/resource (GET: haal resource op, POST: maak resource aan, PUT: update resource, DELETE: verwijder resource, OPTIONS: haal mogelijke methods voor resource op, HEAD: haal header-gegevens op).<br>
+➜ Level 3 | Hypermedia Controls: het maken van een link (o.b.v. HTTP) tussen resources. <br>
 
 Tot slot heb ik het programma Insomnia geïnstalleerd. Dit is een handige tool om API endpoint onderzoek te kunnen doen.
 
@@ -75,20 +74,20 @@ Bedenken + schetsen wat ik wil maken. In 3 lagen opbouwen: progressive enhanceme
 * ✔ ~~Stap 2. Wireflow: core functionaliteiten van user story in wireflow tekenen. (inclusief alle verschillende states van formulier, versturen van data, succes state + evt. errors)~~
 * Stap 3. Breakdown: HTML formulier-elementen + pseudo-code voor wat er in NodeJS gebeurt. 
 
-Stap 1. Core functionaliteiten (week 1):
-<br>
+**Stap 1. Core functionaliteiten (week 1)**
+<br><br>
 Deze week heb ik een site map gemaakt om een idee te krijgen hoe de structuur eruit gaat zien (core functionality).
 <br>
 <img width="300" alt="sitemap" src="https://user-images.githubusercontent.com/112861180/227524750-3568252d-a3b0-4aa0-9ffb-1d3cf4139b39.jpeg">
-<br>
+<br><br>
 Daarnaast heb ik een schets gemaakt van hoe het formulier er ongeveer uit moet komen te zien. Op deze schets heb ik een aantal hints en dingen op op te letten geschreven (core functionality).
 <br>
 <img width="400" alt="ontwerpschets formulier plant toevoegen" src="https://user-images.githubusercontent.com/112861180/227525456-beb716d6-40cb-4838-9e6c-8e5dd0115a31.jpeg">
 
-Stap 2. De core functionaliteiten van user story in wireflow tekenen
-<br>
+**Stap 2. Core functionaliteiten v/d user story tekenen in een wireflow (week 2)**
+<br><br>
+In de wireflow heb ik de verschillende mogelijke states uitgetekend. Zo zie je bijvoorbeeld bij 1.1 de errorstate die de gebruiker ziet als deze geen internet heeft.
 <img width="400" alt="deel 1 wireflow core functionaliteiten" src="https://user-images.githubusercontent.com/112861180/230373517-2fed0319-3a15-4fed-b366-37b5d6c45212.jpeg">
-<br>
 <br>
 <img width="400" alt="deel 2 wireflow core functionaliteiten" src="https://user-images.githubusercontent.com/112861180/230373578-788007c2-d202-4b80-a2ec-db81468fe642.jpeg">
 
@@ -107,13 +106,16 @@ Progressive enhancement: coding stategy om te zorgen dat je website het “altij
 2. Laag 2: presentation layer: CSS (feedback voor de gebruiker + huisstijl)
 3. Laag 3 client-side scripting: Client-side JavaScript (verbetering User Experience )
 
-22-03-23:<br>
+**Workshop UI states formulieren + bouwfase | 22-03-23**
+<br><br>
 Vandaag heb ik mijn werk van sprint 8 naar de werkmap van sprint 9 gehaald. Ik heb de de voorbeeldcode gekopieerd, geplakt en ben hier mee gaan puzzelen (dingen aan/uit zetten en kijken wat het doet). De HTML en CSS ben ik langsgelopen en hier en daar wat dingen aangepast/toegevoegd. Ook heb ik vandaag nieuwe pagina's (.ejs) en de bijbehorende routes (.js) aangemaakt.
 
-23-03-23:<br>
+**Deep Dive Donderdag + bouwfase | 23-03-23**
+<br><br>
 Het doel van vandaag was om de POST method te gebruiken om, middels een formulier, een nieuw stekje toe te kunnen voegen. Dit is gelukt. Mijn eerst stap was het aanpassen van het voorbeeld formulier. Daarna heb ik de GET method gebruikt om een overzicht van alle stekjes (uit de API) in te laden. De POST method maakt het vervolgens mogelijk voor een gebruiker om het formulier in te vullen en op te sturen. Deze data wordt geplaatst op de plantenlijst pagina = een nieuw stekje toegevoegd.
 
-Het concept GET/POST binnen API-server-browser vond ik eerst erg onduidelijk. Om dit te verduidelijken voor mezelf heb ik een schets gemaakt.
+Het concept GET/POST binnen API-server-browser vond ik eerst erg onduidelijk. Ik heb hulp gevraagd bij een docent en samen met klasgenoten naar onze code gekeken. Ook heb ik een schets gemaakt om het abstracte concept duidelijker te krijgen.
+<br>
 <img width="400" alt="mijn schets die de post en get methode binnen API, server en browser duidelijk maakt" src="https://user-images.githubusercontent.com/112861180/230357742-4d317e8f-2f42-4622-8320-b7eba3594f27.jpeg">
 
 #
@@ -123,9 +125,9 @@ Het concept GET/POST binnen API-server-browser vond ik eerst erg onduidelijk. Om
 * ✔~~pagina publiceren (cyclic.sh)~~
 * ✔~~Git commits~~
 
-24-03-32:
-<br>
-De pagina staat nu live op cyclic. Op een gratis account is maar ruimte voor 3 live projecten. Ik heb daarom sprint 8 offline gehaald, het werk uit die sprint komt in deze sprint terug. Ook heb ik twee (cyclic) foutmeldingen opgelost. De eerste ging over de instellingen van node/nodemon (afbeelding 1). Vervolgens moest ik de API link nog even toevoegen op cyclic zodat de data uit de API opgehaald kon worden (afbeelding 2).
+**Code & Design review: test de core-functionality van je interactieve toepassing | 24-03-32**
+<br><br>
+Om anderen mijn pagina te kunnen laten zien/reviewen, heb ik de pagina live gezet op Cyclic. Een gratis account heeft maar ruimte voor 3 live projecten. Ik heb daarom sprint 8 offline gehaald, het werk uit die sprint komt in deze sprint terug. Ook heb ik twee (cyclic) foutmeldingen opgelost. De eerste ging over de instellingen van node/nodemon (afbeelding 1). Vervolgens moest ik de API link nog even toevoegen op cyclic zodat de data uit de API opgehaald kon worden (afbeelding 2).
 <br>
 <br>
 Afbeelding 1.
@@ -148,12 +150,14 @@ Geen controle over welke verschillende devices + browsers mensen gebruiken. Test
 * ~~testen in verschillende browsers/devices.~~
 * ~~code/design reviews~~
 
-24-03-23:<br>
+**Code & Design review: test de core-functionality van je interactieve toepassing | 24-03-32**
+<br><br>
 We hebben vandaag een code & design review gedaan. Ik heb mijn werk gepresenteerd en issues ingeschoten bij klasgenoten. Zelf heb ik (nog) geen issues ontvangen. Ook ben ik bezig geweest met documenteren en het uitwerken van mijn wiki. 
-<br>
+<br><br>
 <img width="400" alt="Tessa presenteert haar werk op een groot scherm" src="https://user-images.githubusercontent.com/112861180/227528456-e29070dd-efbf-4211-b78c-b6fcea8d0275.png">
 
-31-03-23:<br>
+**Device & browser testing + We ❤ Web van Cyd | 31-03-23**
+<br><br>
 Vandaag stond in het teken van testen op verschillende (oude) devices/browsers. Met mijn Plant Swap groepje hebben we onze pagina's getest. Per squad heeft uit elk project iemand zijn of haar bevindingen gepresenteerd. Voor Plant Swap heb ik de presentatie gedaan.
 
 Op welk apparaat, welke browser + browserversie ik mijn pagina heb getest:
@@ -166,7 +170,7 @@ Op welk apparaat, welke browser + browserversie ik mijn pagina heb getest:
 Dit waren mijn bevindingen:
 1. Geen – internet deed het niet.
 2. Ziet er prima uit, zowel in safari als Chrome. (vergelijkbaar met mijn HP laptop op Google Chrome 111)
-3.* Emoji’s worden blokjes (plantje in H1 op index pagina)
+3. * Emoji’s worden blokjes (plantje in H1 op index pagina)
    * 2 de 2e en 3e afbeeldingen in de carrousel op index pagina laden niet. 
    * Op de planten overzichtspagina zijn de planten afbeeldingen super smal/langgerekt
 4. * Emoji -> blokje met kruisje erin (H1 index & in buttons in formulieren)
@@ -177,7 +181,6 @@ Dit waren mijn bevindingen:
      * emoji’s laden niet in buttons
       * menu in header kun je wel aanklikken + opent, laat vervolgens geen menu items zien (CSS?)
 <br>
-<br>
 Can I use laat zien dat custom properties niet ondersteund worden in safari versie 6
 <br>
 <img width="500" alt="can i use laat zien dat custom properties niet ondersteund worden in safari versie 6" src="https://user-images.githubusercontent.com/112861180/230711971-1a7118ea-d2d7-41ef-9095-c0ebeb9618de.png">
@@ -186,8 +189,34 @@ Can I use laat zien dat custom properties niet ondersteund worden in safari vers
 De oude Ipod touch waarop mijn plantswap pagina te zien is. Omdat custom properties in Safari 6 niet ondersteund worden zie je geen CSS styling.
 <img width="300" alt="oude iPod waarop mijn plantswap pagina te zien is" src="https://user-images.githubusercontent.com/112861180/229519240-9095acb0-7860-4ded-ba87-408d37fd7bf5.jpeg">
 
-<img width="300" alt="iPod Touch waarop mijn plantswap pagina te zien is maar zonder stijling" src="https://user-images.githubusercontent.com/112861180/229519560-30bbee9c-0a62-4944-a600-d06ce6e949ab.jpeg">
+<img width="300" alt="iPod Touch waarop mijn plantswap pagina te zien is maar zonder styling" src="https://user-images.githubusercontent.com/112861180/229519560-30bbee9c-0a62-4944-a600-d06ce6e949ab.jpeg">
+<br>
+<br>
 
+**Sprint review met de opdrachtgever | 06-04-23**
+
+Wat wil ik laten zien?
+* user story oplossing: een gebruiker kan nu een stekje toevoegen op de overzichtspagina. (formulier + POST)
+* user flow schets voor de states die ik nog niet heb geïmplementeerd? ➜ niet gedaan
+* benoemen: weinig aandacht aan styling & responsiveness besteed, focus vooral op stap 1: core functionalities.
+
+Waar wil ik feedback op ontvangen?
+* mening over fallback hamburger menu in footer? ➜ opdrachtgever vind dit een goed idee.
+* de flow van de website (benoemen: menu op desktop moet nog gerepareerd worden)
+* algemene plantenverzorgingspagina is nu stekjespagina, is dat okay of twee aparte pagina's? ➜ algemene info over verschillende planten: toekomst, nu prio: stekjes lijst + specifieke verzorging van die stekjes
+* API: labels i.p.v. of + tekst voor gebruikersgemak? (bijv. water: veel/gemiddeld/weinig?) ➜ goed idee
+* API: toevoegen extra info (bijv. binnen/buitenplant, standplaats etc.) ➜ goed idee voor later 
+* toezicht op content toevoegen? (of mag iedereen unsupervised uploaden?) ➜ opdrachtgever wil idd check, gaat overleggen met collegas
+
+Overige notities tijdens gesprek opdrachtgever
+<br>
+* idee: Plantswap start in buurtcampus huisstijl -> animeren tot plantswap huisstijl (progressive enhancement/fallback alternatief voor oudere browsers)<br>
+* idee: Tinder flow/spelletje voor als iemand niet weet welk stekje die wil? (geen match met ander persoon maar uit beschikbare stekjes)<br>
+* idee: chat functie – vrijwilligers? (+ controle op toevoegen van stekjes)<br>
+* issue inschieten: img kan inmiddels weer uit API gehaald worden<br>
+* idee: node mailer gebruiken voor nieuwsbrief (geen prio)<br>
+* check: menu hamburger oplossen met CSS? (checken code Duneya)<br>
+* check: nieuwste stekjes op de homepage plaatsen? (checken code Rosa)
 
 # Deeltaak: Control Flow 🌊
 
@@ -207,7 +236,9 @@ _✅De Control Flow is gedocumenteerd in de Wiki van de leertaak_
 
 ## Ontwerpen ✏️
 
-Een Control Flow geeft inzicht in de logica/structuur van je code. Door de methodes en functies visueel te maken, krijg je een duidelijk overzicht van hoe de code werkt en in welke volgorde.
+**Workshop Control Flow | 03-03-23**
+<br><br>
+In de workshop heb ik geleerd dat een Control Flow schets maken inzicht geeft in de logica en structuur van je code. Door de methodes en functies visueel te maken, krijg je een duidelijk overzicht van hoe de code werkt en in welke volgorde.
 
 De schets hieronder is specifiek voor de user story "als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier". 
 
